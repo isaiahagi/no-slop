@@ -1,5 +1,6 @@
 ---
 name: no-slop
+version: 1.0.0
 description: Make work look and read like a person with taste made it, not like AI output or a vibecoded first draft. Use this whenever the user says something looks "AI", "slop", "sloppy", "vibecoded", "generic", "cheap", "template-y", "soulless", "ass", or asks to make something look more polished, professional, handmade, original or less obvious. Also use it proactively before delivering any visual or written work where default choices are likely, including thumbnails, banners, logos, key art, title text, 3D renders and Blender work, image compositing, UI, web pages, game and Roblox UI, HUDs, patch notes and announcements, copy, and code that is meant to be shown or shipped. If the user gives feedback like "looks too AI", "make it less generic" or "this feels vibecoded", load this skill before changing anything.
 ---
 
